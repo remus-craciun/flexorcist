@@ -15,7 +15,6 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@google/genai": "^2.21.0",
     "drizzle-orm": "^0.45.2",
     "hono": "^4.13.7",
     "zod": "^4.5.4"

@@ -144,7 +144,7 @@ export async function generateProgram(
   const result = await apiRequest<{ program: ProgramDetail; createdExerciseCount: number }>(
     "/programs/generate",
     // The server calls a model here, so this outlives the default request deadline.
-    { body: input, timeoutMs: 180_000 },
+    { body: input, timeoutMs: 600_000 },
   );
   await refreshLocal();
   const program = await getProgramByServerId(result.program.id);

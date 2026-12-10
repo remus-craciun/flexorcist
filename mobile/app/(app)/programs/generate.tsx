@@ -118,7 +118,7 @@ export default function GenerateProgramScreen() {
   return (
     <KeyboardSafeScreen contentClassName="grow gap-6 px-5 py-6">
       <AppText variant="small" tone="muted">
-        Gemini builds a full program from your profile: workouts for home, park,
+        We build a full program from your profile: workouts for home, park,
         and gym. New movements are saved to the exercise library and reused
         later.
       </AppText>
