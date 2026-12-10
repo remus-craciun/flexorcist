@@ -3,12 +3,14 @@ import { SymbolView } from "expo-symbols";
 
 import { useTheme } from "@/theme";
 
+// SDK 58 removed the navigator's initialRouteName prop; the layout anchor sets the first tab.
+export const unstable_settings = { anchor: "home" };
+
 export default function AppLayout() {
   const theme = useTheme();
 
   return (
     <Tabs
-      initialRouteName="home"
       screenOptions={{
         headerShown: false,
         sceneStyle: { backgroundColor: theme.canvas },

@@ -17,7 +17,6 @@
       "bundleIdentifier": "com.remus.mihai1997.flexorcist"
     },
     "android": {
-      "usesCleartextTraffic": true,
       "adaptiveIcon": {
         "backgroundColor": "#662CD9",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -67,7 +66,8 @@
         }
       ],
       "expo-sqlite",
-      "expo-web-browser"
+      "expo-web-browser",
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true

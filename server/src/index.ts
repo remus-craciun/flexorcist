@@ -48,12 +48,13 @@ app.route("/programs", programRoutes(db, env));
 console.log(`Flexorcist API listening on http://0.0.0.0:${env.PORT}`);
 log.info("server.started", {
   port: env.PORT,
-  geminiModel: env.GEMINI_MODEL,
-  geminiConfigured: Boolean(env.GEMINI_API_KEY),
+  generatorUrl: env.DB_GENERATOR_URL,
 });
 
 export default {
   port: env.PORT,
   hostname: "0.0.0.0",
+  // Program generation waits minutes on the db-generator; Bun's 10s default would drop it.
+  idleTimeout: 0,
   fetch: app.fetch,
 };

@@ -11,7 +11,7 @@ Personal workout program builder: Bun + Hono API (SQLite) and Expo mobile app.
 
 ```bash
 cd server
-cp .env.example .env   # set JWT_SECRET and GEMINI_API_KEY
+cp .env.example .env   # set JWT_SECRET (and DB_GENERATOR_URL if not the default)
 bun install
 bun run db:migrate
 bun run dev
@@ -46,4 +46,4 @@ If the server has no user, registration is shown. Otherwise only login is availa
 
 - Hierarchy: **Program → Workout → Exercise**
 - Programs are max 4 weeks. Adding a training day seeds `home`, `park`, and `gym` workouts.
-- `POST /programs/generate` uses Gemini + the saved profile. New movements are stored as exercises (`source: ai`) and reused by name later.
+- `POST /programs/generate` sends the saved profile to the local db-generator service (`DB_GENERATOR_URL`). New movements are stored as exercises (`source: ai`) and reused by name later.
